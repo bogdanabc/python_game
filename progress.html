@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Прогресс — Python-игра</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Изучай Python играя</h1>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="theory.html">Теория</a>
+      <a href="tasks.html">Задания</a>
+      <a href="progress.html">Прогресс</a>
+      <a href="help.html">Справка</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Ваш прогресс</h2>
+    <div class="task">
+      <p>Выполнено заданий: <strong id="doneCount">0</strong> из 3</p>
+      <div class="progress-bar"><span id="bar" style="width:0%">0%</span></div>
+      <p id="recommend">Начните с задания 1.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Проект по дисциплине «Технологии искусственного интеллекта»</p>
+  </footer>
+
+  <script>
+    const done = JSON.parse(localStorage.getItem("pythonDone") || "[]");
+    const total = 3;
+    const percent = Math.round(done.length / total * 100);
+
+    document.getElementById("doneCount").textContent = done.length;
+    document.getElementById("bar").style.width = percent + "%";
+    document.getElementById("bar").textContent = percent + "%";
+
+    if (done.length === 0) {
+      document.getElementById("recommend").textContent = "Начните с задания 1.";
+    } else if (done.length < total) {
+      document.getElementById("recommend").textContent =
+        "Продолжайте! Осталось заданий: " + (total - done.length) + ".";
+    } else {
+      document.getElementById("recommend").textContent =
+        "Отлично! Все задания выполнены.";
+    }
+  </script>
+</body>
+</html>

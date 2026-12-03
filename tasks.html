@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Задания — Python-игра</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Изучай Python играя</h1>
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="theory.html">Теория</a>
+      <a href="tasks.html">Задания</a>
+      <a href="progress.html">Прогресс</a>
+      <a href="help.html">Справка</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Практические задания</h2>
+
+    <!-- Задание 1 -->
+    <section class="task" data-task="1">
+      <h3>Задание 1. Переменные</h3>
+      <p>Создайте переменную <code>x</code> со значением <code>10</code>.</p>
+      <textarea id="code1" placeholder="Введите код..."></textarea>
+      <button class="btn" onclick="checkTask(1)">Проверить</button>
+      <div class="result" id="result1"></div>
+    </section>
+
+    <!-- Задание 2 -->
+    <section class="task" data-task="2">
+      <h3>Задание 2. Ветвление</h3>
+      <p>Напишите условие: если <code>a &gt; 5</code>, выведите <code>"больше"</code>.</p>
+      <textarea id="code2" placeholder="Введите код..."></textarea>
+      <button class="btn" onclick="checkTask(2)">Проверить</button>
+      <div class="result" id="result2"></div>
+    </section>
+
+    <!-- Задание 3 -->
+    <section class="task" data-task="3">
+      <h3>Задание 3. Цикл</h3>
+      <p>Напишите цикл, который выводит числа от 0 до 4.</p>
+      <textarea id="code3" placeholder="Введите код..."></textarea>
+      <button class="btn" onclick="checkTask(3)">Проверить</button>
+      <div class="result" id="result3"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Проект по дисциплине «Технологии искусственного интеллекта»</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
