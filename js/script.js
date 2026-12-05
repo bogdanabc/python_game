@@ -1,8 +1,9 @@
 // Эталонные ответы (упрощённая проверка по ключевым фрагментам)
 const answers = {
-  1: ["x = 10", "x=10"],
-  2: ["if a > 5:", "if a>5:"],
-  3: ["for i in range(5):", "for i in range(0,5):", "for i in range(0, 5):"]
+  1: ["sorted(", ".sort("],                     // Сортировка
+  2: ["max("],                                  // Максимум
+  3: ["range(2, 21, 2)", "range(2,21,2)"],      // Чётные
+  4: ["sum(", "sum(range"]                      // Сумма
 };
 
 function checkTask(num) {
