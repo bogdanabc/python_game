@@ -198,3 +198,25 @@ textarea {
   color: #2b5d8c;
   margin-bottom: 6px;
 }
+
+/* Ограничиваем картинки в теории и заданиях */
+.theory-img,
+.task-img {
+  width: 100%;              /* Занимает всю ширину контейнера, но не больше */
+  max-width: 500px;         /* Максимальная ширина — 500px (чтобы не были огромными) */
+  height: auto;             /* Сохраняет пропорции */
+  border-radius: 10px;
+  margin: 16px 0;           /* Отступы сверху и снизу */
+  display: block;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Картинки в словаре (они должны быть поменьше) */
+.dict-img {
+  width: 100%;
+  max-width: 200px;         /* Максимальная ширина для карточек словаря — 200px */
+  height: auto;
+  border-radius: 8px;
+  margin: 0 auto 12px auto; /* Центрируем по горизонтали */
+  display: block;
+}
